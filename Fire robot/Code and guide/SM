@@ -1,0 +1,10 @@
+• Arduino Uno (1) aur USB cable
+• Flame sensor module (3) – left, center, right ke liye, taaki aag ki direction pata chale
+• Chassis ke saath 2 BO motors aur 2 wheels, plus 1 caster wheel
+• L298N motor driver (1) – wheels chalane ke liye
+• Mini water pump (3–6V) aur 1 relay module – paani spray karne ke liye
+• Chhota water tank (plastic bottle chalegi) aur silicone pipe/nozzle
+• Servo motor SG90 (1) – nozzle ko ghumane ke liye
+• Ultrasonic sensor HC-SR04 – rukawat se bachne ke liye
+• Battery: 2 × 18650 cells with holder ya 9V battery (motor aur pump ke liye alag supply ho to behtar)
+• Jumper wires, breadboard, switch, buzzer (alarm ke liye)
